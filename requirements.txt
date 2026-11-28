@@ -1,0 +1,6 @@
+youtube-transcript-api
+yt-dlp
+qdrant-client
+sentence-transformers
+groq
+python-dotenv
